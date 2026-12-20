@@ -1,8 +1,6 @@
 # Hello Welcome, I'm Tony
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=green" /></a>
 
-
-I am a CS graduate with a profound interest in GRC and Auditing.
+I am a MS graduate profound interest in AI GRC and AI risk management.
 
 ## Objective
 
@@ -15,8 +13,8 @@ This page was created for employers to see my work and enthusiasts to review my 
 |-----------------------------------------------|----------------------------|
 | ISO 27001 SoA for AWS Cloud Infrastructure    | <a href="https://github.com/cyberproprojects/ISO-27001-Cloud-Controls-.git">ISO 27001 SoA for Cloud</a>|
 | Responsible Risk Assessment for EU AI Act     | <a href="https://github.com/cyberproprojects/Risk-Assessment-for-EU-AI-ACT.git">AI Risk Assessment</a>|
-
-
+| Responsible Risk Assessment for EU AI Act     | <a href="https://github.com/cyberproprojects/Risk-Assessment-for-EU-AI-ACT.git">AI Risk Assessment</a>|
+| Responsible Risk Assessment for EU AI Act     | <a href="https://github.com/cyberproprojects/Risk-Assessment-for-EU-AI-ACT.git">AI Risk Assessment</a>|
 
 
 
